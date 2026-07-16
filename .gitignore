@@ -1,0 +1,7 @@
+node_modules/
+browser-data/
+*.har
+*.zip
+apikey.txt
+account.json
+akun.txt
